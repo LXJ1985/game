@@ -1,0 +1,22 @@
+spring:
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+sysUser: LXJ
+age: 20
+money: 123.45
+birth: 2002/12/02
+
+com:
+  lxj:
+    model:
+      users:
+        name: eyeapple
+        gender: man
+        age: 20
+        money: 2003.00
+        birth: 2022/12/02
+        likes:
+          - sing
+          - running
+          - reading
